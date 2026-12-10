@@ -1,0 +1,1462 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#263B34" />
+
+  <title>Zira Events | Curated Events & Experiences</title>
+
+  <meta name="description" content="Thoughtfully curated weddings, celebrations and memorable experiences across Nigeria. Discover Zira Events and join our network of event professionals." />
+  <meta property="og:title" content="Zira Events | Curated Experiences" />
+  <meta property="og:description" content="Thoughtfully planned weddings, celebrations and experiences by Zira Events." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --green: #263B34;
+      --green-light: #354C43;
+      --cream: #F2EEE5;
+      --white: #FBFAF7;
+      --gold: #B08F63;
+      --muted: #81766A;
+      --border: #DED8CC;
+      --sage: #A6AA96;
+      --charcoal: #302F2A;
+      --soft: #E7E2D8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 25px;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--charcoal);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    .nav {
+      padding: 21px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 35px;
+      letter-spacing: 3px;
+      font-weight: 600;
+      color: var(--green);
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 23px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .nav-links a:not(.button):hover {
+      color: var(--gold);
+    }
+
+    /* BUTTONS */
+
+    .button {
+      display: inline-block;
+      padding: 13px 23px;
+      background: var(--green);
+      color: white;
+      border: 1px solid var(--green);
+      cursor: pointer;
+      transition: .25s ease;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .button:hover {
+      background: var(--green-light);
+      border-color: var(--green-light);
+      transform: translateY(-2px);
+    }
+
+    .button-outline {
+      background: transparent;
+      color: var(--green);
+    }
+
+    .button-outline:hover {
+      color: white;
+    }
+
+    /* TYPOGRAPHY */
+
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      line-height: 1.12;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 19px;
+    }
+
+    /* HERO */
+
+    .hero {
+      background: var(--green);
+      color: white;
+      padding: 112px 0 105px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero-inner {
+      max-width: 790px;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: clamp(46px, 7vw, 78px);
+      max-width: 780px;
+      margin-bottom: 25px;
+    }
+
+    h1 em {
+      color: #D3B993;
+      font-weight: 400;
+    }
+
+    .hero p {
+      max-width: 555px;
+      color: #D5DDD7;
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero .button {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--charcoal);
+    }
+
+    .hero .button:hover {
+      background: #C1A57D;
+      border-color: #C1A57D;
+    }
+
+    .hero .button-outline {
+      background: transparent;
+      color: white;
+      border-color: #89988F;
+    }
+
+    .hero .button-outline:hover {
+      background: white;
+      color: var(--green);
+    }
+
+    .hero-decoration {
+      position: absolute;
+      right: -100px;
+      bottom: -240px;
+      width: 550px;
+      height: 550px;
+      border: 1px solid #63766B;
+      border-radius: 50%;
+      opacity: .4;
+      pointer-events: none;
+    }
+
+    .hero-decoration::before,
+    .hero-decoration::after {
+      content: "";
+      position: absolute;
+      border: 1px solid #63766B;
+      border-radius: 50%;
+      inset: 35px;
+    }
+
+    .hero-decoration::after {
+      inset: 75px;
+    }
+
+    /* GENERAL SECTIONS */
+
+    section {
+      padding: 88px 0;
+    }
+
+    .section-heading {
+      max-width: 680px;
+      margin-bottom: 42px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(35px, 5vw, 51px);
+      color: var(--green);
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* SERVICES */
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .service {
+      background: var(--white);
+      padding: 34px;
+      border: 1px solid var(--border);
+      transition: .25s ease;
+    }
+
+    .service:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+
+    .service-number {
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 2px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .service h3 {
+      font-size: 30px;
+      color: var(--green);
+      margin-bottom: 13px;
+    }
+
+    .service p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 22px;
+    }
+
+    .service a {
+      font-size: 11px;
+      font-weight: 700;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 4px;
+    }
+
+    /* STATEMENT */
+
+    .statement {
+      background: var(--soft);
+      text-align: center;
+    }
+
+    .statement h2 {
+      font-size: clamp(35px, 5vw, 54px);
+      max-width: 780px;
+      color: var(--green);
+      margin: 0 auto 22px;
+    }
+
+    .statement p {
+      color: var(--muted);
+      font-size: 13px;
+      max-width: 560px;
+      margin: auto;
+    }
+
+    /* WEDDINGS */
+
+    .wedding-section {
+      background: var(--white);
+    }
+
+    .wedding-options {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 17px;
+      align-items: stretch;
+    }
+
+    .wedding-option {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      padding: 30px 25px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .wedding-option.featured {
+      background: var(--green);
+      color: white;
+      border-color: var(--green);
+    }
+
+    .wedding-label {
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 19px;
+    }
+
+    .wedding-option.featured .wedding-label {
+      color: #D3B993;
+    }
+
+    .wedding-option h3 {
+      font-size: 29px;
+      color: var(--green);
+      margin-bottom: 15px;
+    }
+
+    .wedding-option.featured h3 {
+      color: white;
+    }
+
+    .wedding-option p {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .wedding-option.featured p {
+      color: #D5DDD7;
+    }
+
+    .wedding-timeline {
+      font-size: 11px;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      margin-top: auto;
+      margin-bottom: 23px;
+      color: var(--charcoal);
+    }
+
+    .wedding-option.featured .wedding-timeline {
+      border-color: #52645A;
+      color: #E4E7E2;
+    }
+
+    .wedding-option .button {
+      margin-top: 10px;
+    }
+
+    .wedding-option.featured .button {
+      background: var(--gold);
+      color: var(--charcoal);
+      border-color: var(--gold);
+    }
+
+    /* INVESTMENT */
+
+    .investment-panel {
+      background: var(--soft);
+      padding: 34px;
+      margin-top: 28px;
+      border-left: 3px solid var(--gold);
+    }
+
+    .investment-panel h3 {
+      font-size: 30px;
+      color: var(--green);
+      margin-bottom: 13px;
+    }
+
+    .investment-panel p {
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 850px;
+      margin-bottom: 20px;
+    }
+
+    .investment-panel .button {
+      margin-top: 3px;
+    }
+
+    /* BESPOKE PRODUCTIONS */
+
+    .bespoke-production {
+      margin-top: 55px;
+      padding: 43px;
+      background: var(--green);
+      color: white;
+    }
+
+    .bespoke-production .eyebrow {
+      color: #D3B993;
+    }
+
+    .bespoke-production h3 {
+      font-size: clamp(32px, 4vw, 43px);
+      max-width: 670px;
+      margin-bottom: 17px;
+    }
+
+    .bespoke-production p {
+      color: #D5DDD7;
+      font-size: 13px;
+      max-width: 800px;
+      margin-bottom: 15px;
+    }
+
+    .bespoke-production .button {
+      background: var(--gold);
+      color: var(--charcoal);
+      border-color: var(--gold);
+      margin-top: 10px;
+    }
+
+    /* PROCESS */
+
+    .process {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .process-item {
+      border-top: 1px solid var(--gold);
+      padding-top: 20px;
+    }
+
+    .process-item span {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .process-item h3 {
+      font-size: 27px;
+      color: var(--green);
+      margin: 13px 0;
+    }
+
+    .process-item p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* VENDOR NETWORK */
+
+    .vendor-section {
+      background: var(--soft);
+    }
+
+    .vendor-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .vendor-copy h2 {
+      font-size: clamp(38px, 5vw, 55px);
+      color: var(--green);
+      margin-bottom: 20px;
+    }
+
+    .vendor-copy > p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    .vendor-benefits {
+      list-style: none;
+      margin: 25px 0;
+    }
+
+    .vendor-benefits li {
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--charcoal);
+      font-size: 12px;
+    }
+
+    .vendor-benefits li::before {
+      content: "✦";
+      color: var(--gold);
+      margin-right: 12px;
+    }
+
+    .vendor-panel {
+      background: var(--green);
+      color: white;
+      padding: 40px;
+    }
+
+    .vendor-panel .eyebrow {
+      color: #D3B993;
+    }
+
+    .vendor-panel h3 {
+      font-size: 34px;
+      margin-bottom: 17px;
+    }
+
+    .vendor-panel p {
+      color: #D5DDD7;
+      font-size: 12px;
+      margin-bottom: 19px;
+    }
+
+    .vendor-panel .button {
+      background: var(--gold);
+      color: var(--charcoal);
+      border-color: var(--gold);
+      width: 100%;
+      margin: 10px 0 17px;
+    }
+
+    .vendor-panel .button:hover {
+      background: #C1A57D;
+      border-color: #C1A57D;
+    }
+
+    .vendor-note {
+      font-size: 10px !important;
+      color: #C2CCC4 !important;
+      margin-bottom: 0 !important;
+    }
+
+    /* ENQUIRY */
+
+    .enquiry-section {
+      background: var(--green);
+      color: white;
+    }
+
+    .enquiry-layout {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 65px;
+      align-items: start;
+    }
+
+    .enquiry-copy h2 {
+      font-size: clamp(38px, 5vw, 55px);
+      margin-bottom: 21px;
+    }
+
+    .enquiry-copy p {
+      color: #D5DDD7;
+      font-size: 13px;
+      margin-bottom: 23px;
+    }
+
+    .enquiry-copy .eyebrow {
+      color: #D3B993;
+    }
+
+    form {
+      background: var(--white);
+      color: var(--charcoal);
+      padding: 33px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 17px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid var(--border);
+      background: #F7F5F0;
+      color: var(--charcoal);
+      outline: none;
+      font-size: 12px;
+      border-radius: 0;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+
+    textarea {
+      min-height: 115px;
+      resize: vertical;
+    }
+
+    .form-note {
+      color: var(--muted);
+      font-size: 10px;
+      margin: 18px 0;
+    }
+
+    .submit-button {
+      width: 100%;
+      padding: 16px;
+      background: var(--green);
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 12px;
+      transition: .2s ease;
+    }
+
+    .submit-button:hover {
+      background: var(--green-light);
+    }
+
+    /* FOOTER */
+
+    .footer {
+      background: #1D2C26;
+      color: white;
+      padding: 39px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .footer .logo {
+      color: white;
+      font-size: 29px;
+    }
+
+    .footer p {
+      color: #C2CCC4;
+      font-size: 10px;
+    }
+
+    .footer-contact {
+      margin-top: 24px;
+    }
+
+    .footer-contact p {
+      margin-bottom: 8px;
+      color: #C2CCC4;
+    }
+
+    .footer-contact a {
+      color: #D3B993;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .footer-contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* MOBILE */
+
+    @media(max-width: 900px) {
+      .wedding-options {
+        grid-template-columns: 1fr;
+      }
+
+      .wedding-option {
+        padding: 28px;
+      }
+    }
+
+    @media(max-width: 760px) {
+      .nav {
+        padding: 17px 0;
+      }
+
+      .logo {
+        font-size: 30px;
+      }
+
+      .nav-links {
+        gap: 12px;
+      }
+
+      .nav-links a:not(.button) {
+        display: none;
+      }
+
+      .nav-links .button {
+        padding: 11px 14px;
+        font-size: 11px;
+      }
+
+      .hero {
+        padding: 78px 0;
+      }
+
+      section {
+        padding: 67px 0;
+      }
+
+      .services,
+      .process,
+      .enquiry-layout,
+      .vendor-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .enquiry-layout,
+      .vendor-layout {
+        gap: 35px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .field.full {
+        grid-column: auto;
+      }
+
+      form {
+        padding: 23px;
+      }
+
+      .service {
+        padding: 27px;
+      }
+
+      .investment-panel {
+        padding: 27px;
+      }
+
+      .bespoke-production {
+        padding: 28px;
+        margin-top: 40px;
+      }
+
+      .vendor-panel {
+        padding: 29px;
+      }
+
+      .hero-decoration {
+        right: -280px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="container nav">
+    <a href="#" class="logo">ZIRA<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="#services">What we do</a>
+      <a href="#weddings">Weddings</a>
+      <a href="#process">Our approach</a>
+      <a href="#vendor-network">Vendor network</a>
+      <a href="#enquire" class="button">Start planning</a>
+      <a href="https://wa.me/2347056790153" target="_blank" rel="noopener noreferrer">
+        Chat with us ↗
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <div class="eyebrow">Events · Celebrations · Experiences</div>
+
+        <h1>
+          More than an event.
+          <em>An experience worth <br>remembering.</em>
+        </h1>
+
+        <p>
+          We plan, coordinate and create thoughtful experiences
+          around the moments that matter. From weddings and intimate
+          celebrations to curated gatherings and social experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#enquire" class="button">Let's plan your event</a>
+          <a href="#services" class="button button-outline">Explore our services</a>
+        </div>
+
+      </div>
+
+      <div class="hero-decoration"></div>
+    </section>
+
+    <!-- SERVICES -->
+
+    <section id="services">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">What we do</div>
+
+          <h2>There is always a reason to create something memorable.</h2>
+
+          <p>
+            Whatever the occasion, we bring the planning, coordination
+            and thoughtful details together to create an experience
+            that feels intentional.
+          </p>
+        </div>
+
+        <div class="services">
+
+          <article class="service">
+            <div class="service-number">01 / WEDDINGS</div>
+            <h3>For the beginning of forever.</h3>
+            <p>
+              Wedding planning, coordination and management for couples
+              who want to enjoy their celebrations without carrying
+              every detail themselves.
+            </p>
+            <a href="#weddings">Explore wedding services →</a>
+          </article>
+
+          <article class="service">
+            <div class="service-number">02 / PERSONAL CELEBRATIONS</div>
+            <h3>Celebrate them properly.</h3>
+            <p>
+              Thoughtful birthdays, anniversaries, proposals, surprises
+              and personal milestones designed around the people
+              you're celebrating.
+            </p>
+            <a href="#enquire" data-service="Personal celebration">Plan a celebration →</a>
+          </article>
+
+          <article class="service">
+            <div class="service-number">03 / INTIMATE EVENTS</div>
+            <h3>Bring your people together.</h3>
+            <p>
+              Private dinners, bridal showers, reunions, family gatherings
+              and intimate celebrations worth remembering.
+            </p>
+            <a href="#enquire" data-service="Intimate event">Plan a gathering →</a>
+          </article>
+
+          <article class="service">
+            <div class="service-number">04 / CURATED EXPERIENCES</div>
+            <h3>Let's make memories outside the ordinary.</h3>
+            <p>
+              Road trips, friendship experiences, themed outings,
+              social gatherings and thoughtfully curated activities.
+            </p>
+            <a href="#enquire" data-service="Curated experience">Create an experience →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND STATEMENT -->
+
+    <section class="statement">
+      <div class="container">
+
+        <div class="eyebrow">The Zira perspective</div>
+
+        <h2>Some moments deserve more than just showing up.</h2>
+
+        <p>
+          They deserve intention, thoughtful planning and the little
+          details that make people feel considered.
+          That's what we bring to every experience.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- WEDDINGS -->
+
+    <section class="wedding-section" id="weddings">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Weddings by Zira</div>
+
+          <h2>Three ways to experience Zira.</h2>
+
+          <p>
+            Whether you need comprehensive planning, professional
+            guidance or experienced event-day management, we offer
+            different levels of support to suit your wedding journey.
+          </p>
+        </div>
+
+        <div class="wedding-options">
+
+          <article class="wedding-option featured">
+            <div class="wedding-label">01 / FULL-SERVICE</div>
+            <h3>The Zira Experience</h3>
+
+            <p>
+              Full-Service Wedding Curation for couples who want
+              comprehensive planning, creative direction and
+              professional coordination from concept to celebration.
+            </p>
+
+            <p>
+              Covers one main event and up to two additional
+              wedding-related events, subject to the agreed scope.
+            </p>
+
+            <div class="wedding-timeline">
+              <strong>Minimum planning:</strong> 6 months<br>
+              <strong>Ideal timeline:</strong> 9–12 months
+            </div>
+
+            <a href="#enquire" class="button" data-service="Wedding">
+              Discuss your wedding
+            </a>
+          </article>
+
+          <article class="wedding-option">
+            <div class="wedding-label">02 / PARTIAL PLANNING</div>
+            <h3>The Guided Zira Experience</h3>
+
+            <p>
+              For couples who have started planning and need
+              professional structure, guidance, vendor alignment
+              and coordination to bring everything together.
+            </p>
+
+            <div class="wedding-timeline">
+              <strong>Minimum planning:</strong> 4 months<br>
+              <strong>Ideal timeline:</strong> 5–8 months
+            </div>
+
+            <a href="#enquire" class="button button-outline"
+               data-service="Wedding">
+              Discuss your wedding
+            </a>
+          </article>
+
+          <article class="wedding-option">
+            <div class="wedding-label">03 / EVENT EXECUTION</div>
+            <h3>Zira Event Management</h3>
+
+            <p>
+              For couples who have handled the planning and need
+              experienced professionals to manage vendors,
+              timelines, transitions and event-day execution.
+            </p>
+
+            <div class="wedding-timeline">
+              <strong>Minimum notice:</strong> 6–8 weeks
+            </div>
+
+            <a href="#enquire" class="button button-outline"
+               data-service="Wedding">
+              Discuss your wedding
+            </a>
+          </article>
+
+        </div>
+
+        <!-- INVESTMENT -->
+
+        <div class="investment-panel">
+          <div class="eyebrow">Investment</div>
+
+          <h3>A considered approach to every event.</h3>
+
+          <p>
+            Every event is different. Our fees are based on the event
+            scope, location, guest count, planning requirements and
+            level of coordination involved. We develop proposals
+            around your event and its specific needs.
+          </p>
+
+          <a href="#enquire" class="button">
+            Enquire about your event
+          </a>
+        </div>
+
+        <!-- BESPOKE PRODUCTIONS -->
+
+        <div class="bespoke-production">
+          <div class="eyebrow">Beyond conventional planning</div>
+
+          <h3>Bespoke Wedding &amp; Experiential Productions</h3>
+
+          <p>
+            Some celebrations require more than conventional wedding
+            planning. For weddings involving elaborate cultural
+            programming, multi-location celebrations, large-scale
+            entertainment, carnival experiences or specialised
+            productions, Zira offers bespoke planning and
+            experiential curation.
+          </p>
+
+          <p>
+            These engagements are assessed individually based on
+            the creative vision, event scale, production requirements,
+            number of event days and logistical complexity.
+          </p>
+
+          <p>
+            A tailored scope of work and investment proposal will
+            be provided following an initial consultation.
+          </p>
+
+          <a href="#enquire" class="button" data-service="Wedding">
+            Enquire about a bespoke production
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+
+    <section id="process">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">How we work</div>
+          <h2>From your idea to an experience.</h2>
+          <p>
+            We make the process clear, collaborative and intentional.
+          </p>
+        </div>
+
+        <div class="process">
+
+          <div class="process-item">
+            <span>STEP 01</span>
+            <h3>Tell us your idea.</h3>
+            <p>
+              Share your occasion, expectations, date, location and budget.
+            </p>
+          </div>
+
+          <div class="process-item">
+            <span>STEP 02</span>
+            <h3>Let's plan together.</h3>
+            <p>
+              We discuss your needs, recommend an approach and present a proposal.
+            </p>
+          </div>
+
+          <div class="process-item">
+            <span>STEP 03</span>
+            <h3>Experience the moment.</h3>
+            <p>
+              Once booked, we coordinate the agreed details so you can be present.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- VENDOR NETWORK -->
+
+    <section class="vendor-section" id="vendor-network">
+      <div class="container vendor-layout">
+
+        <div class="vendor-copy">
+
+          <div class="eyebrow">The Zira Vendor Network</div>
+
+          <h2>Good events begin with the right people.</h2>
+
+          <p>
+            Finding reliable event professionals shouldn't be a guessing
+            game. We're building a directory of event vendors and creative
+            professionals across Nigeria to make sourcing and recommending
+            the right people easier.
+          </p>
+
+          <p>
+            Whether you're a photographer, caterer, decorator, makeup artist,
+            planner, entertainer, rental company or another creative
+            professional, we'd love to connect with you.
+          </p>
+
+          <ul class="vendor-benefits">
+            <li>Be considered for relevant Zira projects.</li>
+            <li>Become part of a growing nationwide vendor network.</li>
+            <li>Make it easier for people to discover your services.</li>
+          </ul>
+
+          <p>
+            We're particularly interested in connecting with professionals
+            in the South-East, but welcome submissions from across Nigeria.
+          </p>
+
+        </div>
+
+        <div class="vendor-panel">
+
+          <div class="eyebrow">For event professionals</div>
+
+          <h3>Join our vendor network.</h3>
+
+          <p>
+            Tell us about your business, the services you offer and
+            where you work. Submit your details and portfolio for
+            consideration.
+          </p>
+
+          <a
+            href="https://forms.gle/bdQAWcXTa5iwWFni8"
+            class="button"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Register as a vendor ↗
+          </a>
+
+          <p class="vendor-note">
+            All submissions are subject to a verification and vetting
+            process. Registration does not guarantee approval,
+            referrals or bookings. Only submit your details if you're
+            comfortable participating in this process.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ENQUIRY -->
+
+    <section class="enquiry-section" id="enquire">
+      <div class="container enquiry-layout">
+
+        <div class="enquiry-copy">
+
+          <div class="eyebrow">Let's get started</div>
+
+          <h2>What are we celebrating?</h2>
+
+          <p>
+            Every memorable experience begins with an idea.
+            Tell us a little about yours and let's explore
+            how Zira can bring it to life.
+          </p>
+
+          <p>
+            Whether you're planning a 2027 wedding, a milestone birthday,
+            an intimate gathering or something entirely different,
+            we'd love to hear from you.
+          </p>
+
+        </div>
+
+        <form id="enquiryForm">
+
+          <div class="form-grid">
+
+            <div class="field full">
+              <label for="name">YOUR NAME *</label>
+              <input id="name" name="name" required
+                     placeholder="Your full name">
+            </div>
+
+            <div class="field">
+              <label for="phone">WHATSAPP NUMBER *</label>
+              <input id="phone" name="phone" type="tel" required
+                     placeholder="+234...">
+            </div>
+
+            <div class="field">
+              <label for="email">EMAIL ADDRESS</label>
+              <input id="email" name="email" type="email"
+                     placeholder="you@example.com">
+            </div>
+
+            <div class="field full">
+              <label for="service">WHAT WOULD YOU LIKE TO PLAN? *</label>
+
+              <select id="service" name="service" required>
+                <option value="">Select an event type</option>
+                <option>Wedding</option>
+                <option>Personal celebration</option>
+                <option>Intimate event</option>
+                <option>Curated experience</option>
+                <option>Corporate event</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="date">PREFERRED EVENT DATE</label>
+              <input id="date" name="date" type="date">
+            </div>
+
+            <div class="field">
+              <label for="location">EVENT LOCATION *</label>
+              <input id="location" name="location" required
+                     placeholder="City / State">
+            </div>
+
+            <div class="field">
+              <label for="guests">ESTIMATED GUEST COUNT</label>
+
+              <select id="guests" name="guests">
+                <option value="">Select guest count</option>
+                <option>1–20</option>
+                <option>21–50</option>
+                <option>51–100</option>
+                <option>101–200</option>
+                <option>201–350</option>
+                <option>351–500</option>
+                <option>500+</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="budget">ESTIMATED EVENT BUDGET</label>
+
+              <select id="budget" name="budget">
+                <option value="">Select a budget range</option>
+                <option>Below ₦500,000</option>
+                <option>₦500,000 – ₦1 million</option>
+                <option>₦1 million – ₦3 million</option>
+                <option>₦3 million – ₦5 million</option>
+                <option>₦5 million – ₦15 million</option>
+                <option>₦15 million – ₦25 million</option>
+                <option>Above ₦30 million</option>
+                <option>Still working on my budget</option>
+                <option>Prefer to discuss</option>
+              </select>
+            </div>
+
+            <div class="field full">
+              <label for="details">TELL US A LITTLE ABOUT YOUR IDEA</label>
+
+              <textarea id="details" name="details"
+                placeholder="What do you have in mind? What kind of experience are you hoping to create?"></textarea>
+            </div>
+
+            <div class="field full">
+              <label for="source">HOW DID YOU FIND ZIRA?</label>
+
+              <select id="source" name="source">
+                <option value="">Select one</option>
+                <option>X / Twitter</option>
+                <option>Instagram</option>
+                <option>WhatsApp</option>
+                <option>Referral</option>
+                <option>Google / Search</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+          </div>
+
+          <p class="form-note">
+            By submitting, you agree that Zira Events may contact you about
+            this enquiry. Your information will be used to respond
+            to your request.
+          </p>
+
+          <button class="submit-button" type="submit">
+            SEND YOUR ENQUIRY VIA WHATSAPP →
+          </button>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <a href="#" class="logo">ZIRA<span>.</span></a>
+
+      <p>Creating events that birth experiences and preserve memories.</p>
+
+      <p>© <span id="year"></span> Zira Events Co.</p>
+
+    </div>
+
+    <div class="container footer-contact">
+      <p>Prefer to speak with us?</p>
+      <a href="https://wa.me/2347056790153" target="_blank" rel="noopener noreferrer">
+        WhatsApp: +234 705 679 0153 ↗
+      </a>
+    </div>
+
+  </footer>
+
+  <script>
+    // Zira WhatsApp number
+    // Country code and number only: no +, spaces or dashes.
+
+    const ZIRA_WHATSAPP = "2347056790153";
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // Preselect event type when a service link is clicked.
+
+    document.querySelectorAll("[data-service]").forEach(link => {
+      link.addEventListener("click", () => {
+        document.getElementById("service").value =
+          link.dataset.service;
+      });
+    });
+
+    // Capture campaign attribution from landing-page URL.
+
+    const params = new URLSearchParams(window.location.search);
+
+    const campaignSource = params.get("utm_source");
+    const campaignMedium = params.get("utm_medium");
+    const campaignName = params.get("utm_campaign");
+
+    const sourceField = document.getElementById("source");
+
+    if (campaignSource) {
+      const sourceMap = {
+        x: "X / Twitter",
+        twitter: "X / Twitter",
+        instagram: "Instagram",
+        whatsapp: "WhatsApp",
+        referral: "Referral",
+        google: "Google / Search"
+      };
+
+      sourceField.value =
+        sourceMap[campaignSource.toLowerCase()] || "Other";
+    }
+
+    // Send enquiry to WhatsApp.
+
+    document.getElementById("enquiryForm")
+      .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        if (!/^\d{10,15}$/.test(ZIRA_WHATSAPP)) {
+          alert("Please check Zira's WhatsApp number in the website code.");
+          return;
+        }
+
+        const data = new FormData(this);
+
+        const message = `
+ZIRA EVENTS - NEW ENQUIRY
+
+Name: ${data.get("name")}
+Phone: ${data.get("phone")}
+Email: ${data.get("email") || "Not provided"}
+
+Event type: ${data.get("service")}
+Event date: ${data.get("date") || "Not decided"}
+Location: ${data.get("location")}
+Guest count: ${data.get("guests") || "Not specified"}
+Budget: ${data.get("budget") || "Not specified"}
+
+Event idea:
+${data.get("details") || "Not provided"}
+
+How they found us: ${data.get("source") || "Not specified"}
+
+Campaign source: ${campaignSource || "Direct / Unknown"}
+Campaign medium: ${campaignMedium || "Not specified"}
+Campaign name: ${campaignName || "Not specified"}
+        `.trim();
+
+        const whatsappURL =
+          `https://wa.me/${ZIRA_WHATSAPP}?text=${encodeURIComponent(message)}`;
+
+        const newWindow = window.open(
+          whatsappURL,
+          "_blank",
+          "noopener,noreferrer"
+        );
+
+        if (!newWindow) {
+          window.location.href = whatsappURL;
+        }
+
+      });
+
+  </script>
+
+</body>
+</html>
